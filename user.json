@@ -1,0 +1,10 @@
+[{
+  "user_id": "pau",
+  "name":  "Pau",
+  "gender": "men",
+  "height_cm": 180,
+  "weight_kg": 80,
+  "birthday": "1990-01-01",
+  "email": "pau12@gmail.com",
+  "activity": "active"
+}]

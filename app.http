@@ -1,0 +1,128 @@
+### Recuperar todas las usuario
+POST http://localhost:3000/aiRoutine
+Content-Type: application/json
+
+{
+  "user_id":"c8e338fb-1a04-4fce-9f46-68681a72ee6f",
+  "sex": "male",
+  "age": 23,
+  "height": 180,
+  "weight": 70,
+  "activity_level":"moderately_active", 
+  "time_available": "30-60m",
+  "days_per_week": 5,
+  "total_days": 90,
+  "goal": "muscle_gain",
+  "focus": "chest"
+}
+
+### Recuperar todas las usuario
+GET http://localhost:3000/user/username/rujie
+
+### Recuperar una usuario por id
+GET http://localhost:3000/user/c8e338fb-1a04-4fce-9f46-68681a72ee6f
+
+### Crear una usuario con POST
+POST http://localhost:3000/user
+Content-Type: application/json
+
+{
+  "name":"rujie",
+  "user_name":"rujieomg",
+  "gender":"male",
+  "height_cm":180,
+  "weight_kg":80,
+  "birthday":"2000-01-01",
+  "email":"rujieomg@gmail.com",
+  "activity":"active"
+}
+
+### Borrar una película
+DELETE http://localhost:3000/user/roger
+
+### Actualizar una película
+PATCH http://localhost:3000/user/c8e338fb-1a04-4fce-9f46-68681a72ee6f
+Content-Type: application/json
+
+{
+  "birthday": "paubot"
+}
+
+
+### 
+GET http://localhost:3000/routineDay/4
+
+### 
+GET http://localhost:3000/routineDay/day/1/2
+
+### Crear una usuario con POST
+PATCH  http://localhost:3000/routineDay/3
+Content-Type: application/json
+
+{
+  "day":1
+}
+
+### Crear una usuario con POST
+POST http://localhost:3000/routineDay
+Content-Type: application/json
+
+{
+  "user_id":"c8e338fb-1a04-4fce-9f46-68681a72ee6f",
+  "routine_day_title": "RUtinNA PARA AUGMENTAR MASA MUSCULAR",
+  "routine_day_description": "pecho",
+  "day": 2
+}
+
+
+
+### cardio
+GET http://localhost:3000/cardio
+
+### 
+GET http://localhost:3000/cardio/1
+###
+
+GET http://localhost:3000/cardio/routine/3
+
+### Crear una usuario con POST
+PATCH  http://localhost:3000/routineDay/3
+Content-Type: application/json
+
+{
+  "day":1
+}
+
+### Crear una usuario con POST
+POST http://localhost:3000/cardio
+Content-Type: application/json
+
+{
+  "routine_day_id":3,
+  "exercise": "runing",
+  "objective": 5000
+}
+
+
+### Crear una usuario con POST
+POST http://localhost:3000/gymSession
+Content-Type: application/json
+
+{
+  "routine_day_id":3,
+  "title": "Rutina de pecho",
+  "type": "gym"
+}
+
+### Exercise Session
+GET http://localhost:3000/nutritionGoal
+### Exercise Session
+GET http://localhost:3000/exercise/exerciseSession/2
+### Crear una usuario con POST
+PATCH  http://localhost:3000/exerciseSet/1
+Content-Type: application/json
+
+{
+  "reps": 12
+}
+
